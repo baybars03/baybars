@@ -1,0 +1,12 @@
+{
+    "name": "baybars-coaching-platform",
+    "version": "1.0.0",
+    "description": "AI Destekli Lise Kocluk Platformu",
+    "scripts": {
+        "build:css": "npx tailwindcss -i ./public/css/input.css -o ./public/css/output.css --minify",
+        "watch:css": "npx tailwindcss -i ./public/css/input.css -o ./public/css/output.css --watch"
+    },
+    "devDependencies": {
+        "tailwindcss": "^3.4"
+    }
+}

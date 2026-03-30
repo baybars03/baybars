@@ -1,0 +1,17 @@
+{
+    "name": "baybars/coaching-platform",
+    "description": "AI Destekli Lise Kocluk Platformu - YKS odakli dijital kocluk",
+    "type": "project",
+    "require": {
+        "php": ">=8.1",
+        "vlucas/phpdotenv": "^5.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "scripts": {
+        "start": "php -S localhost:8000 -t public"
+    }
+}
